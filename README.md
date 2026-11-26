@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Shadoward: a leaping frog over contour lines">
 </picture>
 
-**Automate the boring, keep the joy.** I'm the automation person, the one people ask to "just script it". Today I'm a product owner for bathymetry and charting at Fugro, and I still write code.
+**Automate the boring, keep the joy.** I'm the automation person, the one people ask to "just script it". I build small tools that give people time back.
 
 This page will hold my side projects. The first one, a survey data utility, is on its way. But first, here's how I got here.
 
